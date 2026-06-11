@@ -1,0 +1,15 @@
+# Output directories
+apk_decompiled/
+output/
+signing/
+
+# Source APK (large binary)
+apk/*.apk
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
+*.iml
